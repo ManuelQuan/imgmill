@@ -1,0 +1,13 @@
+/target/
+**/*.rs.bk
+
+/tmp/
+/scratch/
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
