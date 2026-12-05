@@ -3,4 +3,13 @@ name = "imgmill"
 version = "0.1.0"
 edition = "2024"
 
+[lib]
+name = "imgmill"
+path = "src/lib.rs"
+
 [dependencies]
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "webp"] }
+thiserror = "2.0.21"
+
+[dev-dependencies]
+tempfile = "3.27.0"
